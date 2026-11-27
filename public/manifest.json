@@ -1,0 +1,11 @@
+{
+  "name": "ModCraft AI",
+  "short_name": "ModCraft",
+  "description": "AI-powered Minecraft mod creator — صانع مودات ماين كرافت بالذكاء الاصطناعي",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#10B981",
+  "background_color": "#0E100F",
+  "lang": "ar",
+  "dir": "rtl"
+}

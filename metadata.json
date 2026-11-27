@@ -1,0 +1,6 @@
+{
+  "name": "MineForge AI",
+  "description": "AI-powered studio for generating validated Minecraft Bedrock Add-ons, Java Mods, Data Packs, Shaders, and Modpacks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
